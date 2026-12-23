@@ -1,7 +1,9 @@
 
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 function Home() {
+  const navigate = useNavigate()
+
   const customerName = sessionStorage.getItem('customerName') || ''
 
   const handleLogout = async () => {
@@ -12,10 +14,21 @@ function Home() {
     if (!confirmLogout) return
 
     try {
-      await fetch(`${import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080'}/api/users/logout`, {
-        method: 'POST',
-        credentials: 'include'
-      })
+      const API_BASE_URL = (
+        import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080'
+      ).replace(/\/$/, '')
+
+      const response = await fetch(
+        `${API_BASE_URL}/api/users/logout`,
+        {
+          method: 'POST',
+          credentials: 'include'
+        }
+      )
+
+      if (!response.ok) {
+        console.error('Logout API failed:', response.status)
+      }
     } catch (error) {
       console.error('Logout error:', error)
     }
@@ -24,7 +37,7 @@ function Home() {
     sessionStorage.removeItem('customerName')
     sessionStorage.removeItem('customerRole')
 
-    window.location.href = '/login'
+    navigate('/login', { replace: true })
   }
 
   return (
