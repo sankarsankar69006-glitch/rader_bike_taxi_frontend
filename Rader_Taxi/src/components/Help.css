@@ -1,0 +1,152 @@
+
+.help-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    padding-bottom: 40px;
+}
+
+.help-header {
+    background: #075b78;
+    color: white;
+    padding: 25px 5%;
+}
+
+.help-back-btn {
+    background: transparent;
+    border: 1px solid #ffffff70;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.help-header h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.help-header p {
+    font-size: 14px;
+    color: #dbeafe;
+}
+
+.help-container {
+    width: min(90%, 800px);
+    margin: 30px auto;
+}
+
+.help-welcome {
+    margin-bottom: 22px;
+}
+
+.help-welcome h2 {
+    color: #075b78;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.help-welcome p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.help-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.help-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.help-card-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: none;
+    background: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.help-icon {
+    font-size: 25px;
+}
+
+.help-card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.help-card-content strong {
+    color: #075b78;
+    font-size: 15px;
+}
+
+.help-card-content small {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.help-arrow {
+    color: #075b78;
+    font-size: 23px;
+}
+
+.help-details {
+    padding: 0 18px 18px 58px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.help-footer {
+    margin-top: 25px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.help-footer h3 {
+    color: #075b78;
+    margin-bottom: 8px;
+}
+
+.help-footer p {
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.help-footer small {
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .help-container {
+        width: calc(100% - 24px);
+    }
+
+    .help-header h1 {
+        font-size: 22px;
+    }
+
+    .help-card-button {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .help-details {
+        padding-left: 15px;
+    }
+}

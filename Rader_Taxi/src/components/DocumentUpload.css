@@ -1,0 +1,311 @@
+
+/* ==============================
+   GLOBAL RESET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.document-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F4F7FA;
+    padding: 30px 20px;
+    overflow-x: hidden;
+}
+
+/* ==============================
+   DOCUMENT CARD
+============================== */
+
+.document-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(16, 42, 67, 0.08);
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.document-logo {
+    text-align: center;
+    color: #075B78;
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.document-card h2 {
+    color: #102A43;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.document-subtitle {
+    color: #64748B;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* ==============================
+   UPLOAD FORM - 2 COLUMNS
+============================== */
+
+.document-card form {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+}
+
+/* ==============================
+   UPLOAD GROUP
+============================== */
+
+.upload-group {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.upload-group label {
+    display: block;
+    color: #102A43;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.upload-group input[type="file"] {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 10px;
+    background: #F8FAFC;
+    border: 1px solid #D9E2EC;
+    border-radius: 7px;
+    color: #64748B;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.upload-group input[type="file"]:focus {
+    outline: none;
+    border-color: #075B78;
+}
+
+.upload-group small {
+    display: block;
+    color: #94A3B8;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+/* ==============================
+   FILE SUCCESS
+============================== */
+
+.file-success {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    background: #F0FDF4;
+    color: #166534;
+    padding: 10px;
+    border-radius: 7px;
+    margin-top: 10px;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.file-success span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   REMOVE BUTTON
+============================== */
+
+.remove-button {
+    background: transparent;
+    border: none;
+    color: #DC2626;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.remove-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   ERROR MESSAGE
+============================== */
+
+.file-error {
+    color: #DC2626;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* ==============================
+   SUBMIT BUTTON
+============================== */
+
+.document-button {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 14px;
+    background: #075B78;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background 0.3s;
+}
+
+.document-button:hover {
+    background: #06465D;
+}
+
+.document-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+
+    .document-card {
+        max-width: 650px;
+        padding: 28px;
+    }
+
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 600px) {
+
+    .document-container {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .document-card {
+        width: 100%;
+        padding: 25px 18px;
+    }
+
+    .document-card form {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .document-logo {
+        font-size: 30px;
+    }
+
+    .document-card h2 {
+        font-size: 21px;
+    }
+
+    .document-subtitle {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 360px) {
+
+    .document-card {
+        padding: 20px 12px;
+    }
+
+    .upload-group input[type="file"] {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+}
+
+
+/* FINAL DOCUMENT LAYOUT FIX */
+
+.document-container > .document-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    max-width: 750px !important;
+}
+
+/* Header elements must stay vertically aligned */
+
+.document-container .document-card > .document-logo,
+.document-container .document-card > h2,
+.document-container .document-card > .document-subtitle {
+    display: block !important;
+    width: 100% !important;
+    flex: none !important;
+    text-align: center !important;
+}
+
+/* Only upload fields should be in rows */
+
+.document-container .document-card > form {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    flex: none !important;
+    gap: 22px 18px !important;
+}
+
+.document-container .document-card > form > .document-button {
+    grid-column: 1 / -1 !important;
+}
+
+@media (max-width: 600px) {
+    .document-container .document-card > form {
+        grid-template-columns: 1fr !important;
+    }
+}

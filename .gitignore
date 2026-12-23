@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+**/target/
+**/node_modules/
+**/dist/
+
+# Uploaded private identity documents
+**/rader-private-uploads/

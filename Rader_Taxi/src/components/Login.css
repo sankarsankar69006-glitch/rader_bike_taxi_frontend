@@ -1,0 +1,299 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Container */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4F7FA;
+    padding: 20px;
+}
+
+/* Login Card */
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(16, 42, 67, 0.08);
+}
+
+/* Logo */
+.login-logo {
+    color: #075B78;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+/* Heading */
+.login-card h2 {
+    color: #102A43;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.login-subtitle {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Input Group */
+.input-group {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    color: #102A43;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Mobile Input */
+.mobile-input {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #F8FAFC;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    padding: 0 15px;
+}
+
+.mobile-input:focus-within {
+    border-color: #075B78;
+}
+
+.mobile-input span {
+    color: #075B78;
+    font-weight: bold;
+}
+
+.mobile-input input {
+    width: 100%;
+    padding: 15px 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #102A43;
+    font-size: 15px;
+}
+
+.mobile-input input::placeholder {
+    color: #94A3B8;
+}
+
+/* Password Input */
+.login-input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-input:focus {
+    border-color: #075B78;
+    box-shadow: 0 0 0 3px rgba(7, 91, 120, 0.12);
+}
+
+/* Forgot Password */
+.forgot-password-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.forgot-password {
+    color: #075B78;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: #06465D;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Login Button */
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #075B78;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background-color: #06465D;
+}
+
+.login-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Footer */
+.login-footer {
+    color: #64748B;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.login-footer a {
+    color: #075B78;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+}
+
+/* Forgot Password Popup Overlay */
+.forgot-modal-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(16, 42, 67, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+/* Popup Card */
+.forgot-modal {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: popupOpen 0.25s ease;
+}
+
+@keyframes popupOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Close Button */
+.forgot-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 25px;
+    color: #64748B;
+    cursor: pointer;
+}
+
+/* Popup Subtitle */
+.forgot-subtitle {
+    color: #64748B;
+    font-size: 14px;
+    margin: 12px 0 25px;
+}
+
+/* Step Indicator */
+.forgot-steps {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.forgot-steps span {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #D9E2EC;
+    color: #64748B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.forgot-steps span.active {
+    background: #075B78;
+    color: #FFFFFF;
+}
+
+.forgot-steps div {
+    width: 35px;
+    height: 2px;
+    background: #D9E2EC;
+}
+
+/* Messages */
+.forgot-error {
+    color: #DC2626;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.forgot-success {
+    color: #15803D;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+/* Forgot Password Button */
+.forgot-password {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .forgot-modal {
+        padding: 30px 22px;
+    }
+}

@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.verification-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F4F7FA;
+    padding: 25px 15px;
+}
+
+.verification-card {
+    width: 100%;
+    max-width: 550px;
+    background: #FFFFFF;
+    padding: 35px;
+    border: 1px solid #D9E2EC;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(16, 42, 67, 0.08);
+}
+
+.verification-logo {
+    text-align: center;
+    color: #075B78;
+    font-size: 34px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.verification-card > h2 {
+    text-align: center;
+    color: #102A43;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.verification-description {
+    text-align: center;
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.verification-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    position: relative;
+}
+
+.step-icon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.step-icon.completed {
+    background: #DCFCE7;
+    color: #16A34A;
+}
+
+.step-icon.pending {
+    background: #FFF7ED;
+    color: #D97706;
+    font-size: 25px;
+}
+
+.step-icon.locked {
+    background: #F1F5F9;
+    color: #94A3B8;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h3 {
+    color: #102A43;
+    font-size: 14px;
+    margin: 3px 0 6px;
+}
+
+.step-content p {
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.step-status {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 6px 9px;
+    border-radius: 20px;
+}
+
+.step-status.approved {
+    background: #DCFCE7;
+    color: #15803D;
+}
+
+.step-status.waiting {
+    background: #FFF7ED;
+    color: #C2410C;
+}
+
+.verification-line {
+    height: 30px;
+    width: 2px;
+    background: #D9E2EC;
+    margin: 3px 0 3px 17px;
+}
+
+.verification-message {
+    margin-top: 30px;
+    padding: 18px;
+    text-align: center;
+    background: #FFF7ED;
+    border: 1px solid #FED7AA;
+    border-radius: 10px;
+}
+
+.verification-message h3 {
+    color: #C2410C;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.verification-message p {
+    color: #64748B;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.success-message {
+    background: #F0FDF4;
+    border-color: #BBF7D0;
+}
+
+.success-message h3 {
+    color: #15803D;
+}
+
+.continue-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 8px;
+    background: #075B78;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.continue-button:disabled {
+    background: #CBD5E1;
+    color: #64748B;
+    cursor: not-allowed;
+}
+
+.continue-button:not(:disabled):hover {
+    background: #15803D;
+}
+
+@media (max-width: 480px) {
+    .verification-card {
+        padding: 25px 18px;
+    }
+
+    .step-status {
+        font-size: 10px;
+        padding: 5px 7px;
+    }
+}

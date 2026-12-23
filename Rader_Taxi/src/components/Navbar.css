@@ -1,0 +1,221 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    height: 75px;
+    padding: 0 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    color: #075b78;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.navbar-logo span {
+    color: #48e5a1;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-left: 8px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.duty-btn {
+    min-width: 112px;
+    padding: 11px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.duty-active {
+    background: #e6fff3;
+    color: #07864d;
+}
+
+.duty-inactive {
+    background: #edf1f4;
+    color: #64748b;
+}
+
+.duty-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.duty-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.online {
+    background: #16b86a;
+}
+
+.offline {
+    background: #94a3b8;
+}
+
+.location-btn {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 50%;
+    background: #f0f8f5;
+    color: #16a36a;
+    cursor: pointer;
+}
+
+.location-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.location-btn:hover {
+    background: #dcfce7;
+}
+
+.menu-wrapper {
+    position: relative;
+}
+
+.menu-toggle {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    width: 24px;
+    height: 3px;
+    background: #075b78;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.menu-toggle:hover {
+    background: #f0f6f8;
+}
+
+.captain-menu {
+    position: absolute;
+    top: 53px;
+    right: 0;
+    width: 225px;
+    padding: 9px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.13);
+}
+
+.captain-menu button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 12px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #243b53;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.captain-menu button:hover {
+    background: #f0f8f5;
+    color: #07864d;
+}
+
+.menu-message {
+    padding: 10px;
+    margin: 5px 2px;
+    background: #f1f5f9;
+    color: #64748b;
+    border-radius: 7px;
+    font-size: 12px;
+}
+
+.captain-menu .menu-logout {
+    margin-top: 6px;
+    border-top: 1px solid #e5e7eb;
+    border-radius: 0 0 7px 7px;
+    color: #dc2626;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        height: 65px;
+        padding: 0 12px;
+    }
+
+    .navbar-logo {
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .navbar-logo span {
+        font-size: 9px;
+        margin-left: 3px;
+    }
+
+    .nav-actions {
+        gap: 7px;
+    }
+
+    .duty-btn {
+        min-width: 88px;
+        padding: 10px 8px;
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    .location-btn,
+    .menu-toggle {
+        width: 35px;
+        height: 35px;
+    }
+
+    .captain-menu {
+        top: 45px;
+        width: 205px;
+    }
+}
