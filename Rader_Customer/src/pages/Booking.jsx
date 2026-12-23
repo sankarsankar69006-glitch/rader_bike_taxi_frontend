@@ -17,7 +17,7 @@ import 'leaflet/dist/leaflet.css'
 import '../App.css'
 
 const DEFAULT_CENTER = [12.9214, 80.1913]
-const API_BASE_URL = 'http://localhost:8080'
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080').replace(/\/$/, '')
 
 const destinationIcon = divIcon({
   className: '',
